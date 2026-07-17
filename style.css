@@ -301,6 +301,22 @@ section{
     flex-wrap:wrap;
     margin-top:40px;
 }
+
+.video-grid video{
+    width:240px;          /* Width of each video */
+    height:430px;         /* 9:16 vertical ratio */
+    object-fit:cover;
+    border-radius:20px;
+    border:2px solid #00d4ff;
+    box-shadow:0 0 20px rgba(0,212,255,.5);
+    transition:.4s;
+    cursor:pointer;
+}
+
+.video-grid video:hover{
+    transform:scale(1.05);
+    box-shadow:0 0 35px #00d4ff;
+}
 @media (max-width: 768px) {
 
     header{
@@ -342,19 +358,4 @@ section{
         grid-template-columns: 1fr;
     }
 
-}
-.video-grid video{
-    width:240px;          /* Width of each video */
-    height:430px;         /* 9:16 vertical ratio */
-    object-fit:cover;
-    border-radius:20px;
-    border:2px solid #00d4ff;
-    box-shadow:0 0 20px rgba(0,212,255,.5);
-    transition:.4s;
-    cursor:pointer;
-}
-
-.video-grid video:hover{
-    transform:scale(1.05);
-    box-shadow:0 0 35px #00d4ff;
 }
