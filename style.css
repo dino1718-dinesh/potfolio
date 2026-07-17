@@ -301,7 +301,48 @@ section{
     flex-wrap:wrap;
     margin-top:40px;
 }
+@media (max-width: 768px) {
 
+    header{
+        flex-direction: column;
+        padding: 15px;
+    }
+
+    nav{
+        margin-top: 15px;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero{
+        padding-top: 170px;
+    }
+
+    .profile{
+        width: 180px;
+        height: 180px;
+    }
+
+    h1{
+        font-size: 60px;
+    }
+
+    h2{
+        font-size: 32px;
+    }
+
+    .video-grid{
+        grid-template-columns: 1fr;
+    }
+
+    .skills-container,
+    .contact-container{
+        grid-template-columns: 1fr;
+    }
+
+}
 .video-grid video{
     width:240px;          /* Width of each video */
     height:430px;         /* 9:16 vertical ratio */
